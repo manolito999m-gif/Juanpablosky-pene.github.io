@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps2</title>
+</head>
+<body>
+    <h1>CANDIDATURA DE JUANPABLO</h1>
+    <div class="cuadrado"></div>
+    <style>
+        h1 {
+            color: rgb(255, 255, 255);
+            text-align: center;
+            font-size: 50px;
+            font-family: Arial, Helvetica, sans-serif; 
+            
+        }
+        .cuadrado {
+            width: 1500px;
+            height: 500px;
+            background-color: purple;
+            border-radius: 25px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+    <style>
+        body {
+            background-color: magenta;
+        }
+    </style>
+    <h2>Propuestas de <strong>JUANPABLO</strong></h2>
+    <style>
+        h2 {
+            color: rgb(255, 255, 255);
+            text-align: center;
+            font-size: 40px;
+            font-family: Arial, Helvetica, sans-serif; 
+            position: absolute;
+            top: 30%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+            margin: 0;
+        }
+    </style>
+    <div class="voto-container">
+        <button id="voteBtn" class="vote-btn">Votar</button>
+        <div id="voteCount" class="vote-count">0 votos</div>
+    </div>
+    <style>
+        .vote-btn {
+            padding: 12px 24px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            background-color: #ff00ea;
+            cursor: pointer;
+            position: absolute;
+            top: 65%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10000;
+        }
+        .vote-count {
+            position: absolute;
+            top: 72%;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 20px;
+            z-index: 10000;
+        }
+    </style>
+    <script>
+        document.getElementById('voteBtn').addEventListener('click', function() {
+            alert("Gracias por tu voto");
+        });
+        (function() {
+            const countEl = document.getElementById('voteCount');
+            const btn = document.getElementById('voteBtn');
+            const stored = localStorage.getItem('votes');
+            let votes = stored ? parseInt(stored, 10) : 0;
+            function render() {
+                countEl.textContent = votes + (votes === 1 ? ' voto' : ' votos');
+            }
+            btn.addEventListener('click', function() {
+                votes += 1;
+                localStorage.setItem('votes', votes);
+                render();
+            });
+            render();
+        })();
+    </script>
+    <h3>Si yo fuese presidente mejoraría centros de educación, bajaría de precio los <strong>impuestos</strong>, aumentaría el <strong>salario</strong>, <p>
+        haría <strong>centros para gentes sin techo</strong> para que puedan tener un lugar de acogida, más personal médico <strong>reduciendo la lista de espera</strong> <p>
+            y ayudo a quien lo necesite pero siempre y cuando tenga planes para salir a delante</h3>
+        </p>
+    </p>
+    <style>
+        h3 {
+            color: rgb(255, 255, 255);
+            text-align: center;
+            font-size: 25px;
+            font-family: Arial, Helvetica, sans-serif; 
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+            margin: 0;
+        }
+    </style>
+    <h5>Partido politico Juanpablosky pene</h5>
+    <style>
+        h5 {
+            color: rgb(255, 255, 255);
+            text-align: right;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif; 
+            position: absolute;
+            top: 80%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+            margin: 0;
+        }
+    </style>
+    
+</body>
+
+</html>
